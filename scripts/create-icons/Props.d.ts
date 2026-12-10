@@ -38,14 +38,7 @@ export interface AriaAttributes {
   'aria-controls'?: string
   /** Indicates the element that represents the current item within a container or set of related elements. */
   'aria-current'?:
-    | 'false'
-    | 'true'
-    | 'page'
-    | 'step'
-    | 'location'
-    | 'date'
-    | 'time'
-    | boolean
+    'false' | 'true' | 'page' | 'step' | 'location' | 'date' | 'time' | boolean
   /**
    * Identifies the element (or elements) that describes the object.
    * @see aria-labelledby
@@ -75,14 +68,7 @@ export interface AriaAttributes {
   'aria-flowto'?: string
   /** Indicates the availability and type of interactive popup element, such as menu or dialog, that can be triggered by an element. */
   'aria-haspopup'?:
-    | 'false'
-    | 'true'
-    | 'menu'
-    | 'listbox'
-    | 'tree'
-    | 'grid'
-    | 'dialog'
-    | boolean
+    'false' | 'true' | 'menu' | 'listbox' | 'tree' | 'grid' | 'dialog' | boolean
   /**
    * Indicates whether the element is exposed to an accessibility API.
    * @see aria-disabled.

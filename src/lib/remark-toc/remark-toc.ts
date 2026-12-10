@@ -6,7 +6,7 @@ import { toHast } from 'mdast-util-to-hast'
 import { toHtml } from 'hast-util-to-html'
 import { type VFile } from 'vfile'
 import { type Transformer } from 'unified'
-import type { Nodes } from 'node_modules/mdast-util-toc/lib'
+import type { Nodes } from 'mdast'
 
 export interface MyFile extends VFile {
   data: {

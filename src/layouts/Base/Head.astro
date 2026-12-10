@@ -51,7 +51,10 @@ const appleTouchIcon = await getImage({
 
 <head>
   <script is:inline>
-    const preferredTheme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'
+    const preferredTheme = window.matchMedia('(prefers-color-scheme: dark)')
+      .matches
+      ? 'dark'
+      : 'light'
     const theme = localStorage.getItem('@karamablog/theme') || preferredTheme
     document.documentElement.dataset.theme = theme
   </script>

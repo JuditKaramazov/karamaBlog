@@ -20,6 +20,6 @@ const url =
   'https://raw.githubusercontent.com/VKaramazov/karaLocation/main/location.json'
 
 export const $location = createFetcherStore<LocationStore>([url], {
-  refetchOnReconnect: true,
-  refetchOnFocus: true
+  revalidateOnReconnect: true,
+  revalidateOnFocus: true
 })

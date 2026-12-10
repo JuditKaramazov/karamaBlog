@@ -8,7 +8,7 @@ export async function getStaticPaths() {
 
   return allPosts.map((entry) => {
     if (!entry?.slug) {
-      throw new Error('Missing `slug` field in entry', entry)
+      throw new Error('Missing `slug` field in entry', { cause: entry })
     }
     return {
       params: { slug: entry.slug },

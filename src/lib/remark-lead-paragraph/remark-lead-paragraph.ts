@@ -4,7 +4,7 @@ import { toHtml } from 'hast-util-to-html'
 import { toString } from 'mdast-util-to-string'
 import { type VFile } from 'vfile'
 import { type Transformer } from 'unified'
-import type { Paragraph } from 'node_modules/mdast-util-to-hast/lib/handlers/paragraph'
+import type { Paragraph } from 'mdast'
 
 export interface MyFile extends VFile {
   data: {

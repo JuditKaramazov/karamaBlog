@@ -4,7 +4,7 @@
 //
 import fs from 'node:fs'
 import path from 'node:path'
-import globby from 'globby'
+import { globby } from 'globby'
 import ora, { type Ora } from 'ora'
 import chalk from 'chalk'
 
